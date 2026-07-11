@@ -12,7 +12,10 @@ Backend minimalista de un clon de Uber para practicar la integración E2E con un
 - Base de datos: H2 in-memory (se reinicia con el servidor)
 - Sin variables de entorno requeridas
 
-## Herramientas de exploración
+## Herramientas de exploración7
+
+
+dscs
 
 | Herramienta | URL |
 |-------------|-----|
